@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node seed/downloadImages.js:*)",
+      "Bash(node seed/index.js:*)",
+      "Bash(npm install:*)",
+      "Bash(find:*)",
+      "Bash(del \"E:\\tieuluan\\frontend\\src\\views\\user\\ForgotPassword.vue\")",
+      "Bash(del \"E:\\tieuluan\\frontend\\src\\nul\")"
+    ]
+  }
+}
